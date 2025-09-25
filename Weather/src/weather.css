@@ -1,0 +1,49 @@
+body {
+    background-color: grey;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center; /* vertically center the card */
+    min-height: 100vh;
+}
+
+.parent {
+    text-align: center;
+}
+
+.weather-card {
+    display: flex;
+    flex-direction: column;       /* stack headings vertically */
+    justify-content: space-around; /* equal space between headings */
+    align-items: center;           /* center headings horizontally */
+    margin-top: 30px;
+                  /* space inside the card */
+                   /* space inside the card */
+    background-color: rgb(120, 95, 95);
+    width: 90%;                    /* responsive width */
+    width: 400px;              /* limit max width */
+    height: 400px;                  /* auto height so content fits */
+    border-radius: 20px;
+    color: black;
+    text-align:center;
+    box-sizing: border-box;        /* include padding in width/height */
+}
+
+button {
+    margin-top:10px;
+    border-radius: 30px;
+    cursor: pointer;
+    background-color: rgb(114, 88, 88);
+    padding: 10px 20px;
+    border: none;
+}
+
+input {
+    border-radius: 10px;
+    border: 0.2px solid grey;
+    background-color: rgb(175, 163, 163);
+    padding: 8px 12px;
+    width: 80%;
+    max-width: 250px;
+}
